@@ -78,9 +78,13 @@ jobs:
               exit-code: '1'
               severity: 'UNKNOWN'
         # Push Docker image sur Docker Hub
+                # Push Docker image sur Docker Hub
+
+                        # Push Docker image sur Docker Hub
+
       - name: Push Docker image
         run: docker push $DOCKER_IMAGE_NAME
-        
+
         #slack
       - name: Notify Slack
         if: always()
